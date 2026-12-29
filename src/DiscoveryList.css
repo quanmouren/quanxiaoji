@@ -1,0 +1,11 @@
+.discovery-list{padding-top:20px;background:#f1f1f3}.discovery-row{height:58px;width:100%;display:flex;align-items:center;gap:12px;padding:0 14px;border:0;border-top:1px solid #d8d8dc;border-bottom:1px solid #d8d8dc;background:#fff;text-align:left;color:#c9c9cd}.discovery-row+ .discovery-row{margin-top:8px}.discovery-row strong{flex:1;color:#24242a;font-size:20px;font-weight:500}.discovery-row>svg{width:14px}.discovery-row:not(button){cursor:default}.discovery-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;color:#727e90}.moments-entry{color:#77ad68}
+
+.discovery-icon img{width:36px;height:36px;object-fit:contain}
+
+.discovery-row:nth-child(3),.discovery-row:nth-child(5){margin-top:0;border-top:0}
+
+.discovery-row:nth-child(2){margin-top:20px}
+
+.discovery-row:nth-child(4){margin-top:20px}
+.discovery-row:nth-child(2),.discovery-row:nth-child(4){position:relative;border-bottom:0}
+.discovery-row:nth-child(2)::after,.discovery-row:nth-child(4)::after{content:"";position:absolute;right:0;bottom:0;left:14px;border-bottom:1px solid #d8d8dc;pointer-events:none}

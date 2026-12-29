@@ -1,0 +1,39 @@
+.group-settings-phone{position:relative;background:#f0eff4}
+.group-settings-header{height:88px;flex:0 0 88px;position:relative;display:flex;align-items:center;justify-content:center;background:#000;color:#fff}
+.group-settings-header strong{margin-top:0;transform:translateY(21.5px);font-size:20px;font-weight:600}
+.group-settings-header button{position:absolute;left:12px;top:calc(50% + 21.5px);transform:translateY(-50%);width:36px;height:36px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:transparent}
+.group-settings-header button img{height:26px;width:auto;object-fit:contain}
+.group-settings-content{flex:1;overflow:auto;padding-top:18px;background:#f0eff4}
+.group-settings-members{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:17px 5px;padding:18px 10px;background:#fff}
+.group-settings-member{min-width:0;display:flex;align-items:center;flex-direction:column;gap:5px;color:#555}
+.group-settings-member>span{width:52px;height:52px;display:grid;place-items:center;overflow:hidden;border-radius:0;background:#ededf0;color:#999}
+.group-settings-member img{width:100%;height:100%;object-fit:cover}
+.group-settings-member small{max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+.group-settings-action{min-width:0;display:flex;align-items:center;flex-direction:column;gap:5px;padding:0;border:0;background:transparent;color:#555}
+.group-settings-action>span{width:52px;height:52px;display:grid;place-items:center;overflow:hidden;border-radius:0;background:#ededf0}
+.group-settings-action img{width:100%;height:100%;object-fit:cover}
+.group-settings-action small{max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+.group-settings-action:disabled{opacity:.45}
+.group-settings-row{width:100%;min-height:54px;display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding:0 16px;border:0;background:#fff;color:#222;font-size:14px;text-align:left}
+.group-settings-row strong{font-weight:400;color:#777}
+.group-settings-clear{width:100%;height:52px;margin-top:16px;border:0;background:#fff;color:#d33;font-size:14px}
+.group-name-scrim{position:absolute;z-index:20;inset:0;display:grid;place-items:center;padding:22px;background:#0006}
+.group-name-dialog{width:min(100%,320px);padding:18px;border-radius:12px;background:#fff;box-shadow:0 12px 38px #0003}
+.group-name-dialog header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;color:#222;font-size:16px}
+.group-name-dialog header button{width:30px;height:30px;display:grid;place-items:center;border:0;background:transparent;color:#888}
+.group-name-dialog input{width:100%;height:42px;box-sizing:border-box;padding:0 11px;border:1px solid #dedee3;border-radius:6px;outline:none;font:inherit;font-size:14px}
+.group-name-dialog input:focus{border-color:#07c160}
+.group-name-dialog footer{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.group-name-dialog footer button{min-width:64px;height:34px;padding:0 12px;border:0;border-radius:5px;background:#f0f0f2;color:#333;font:inherit;font-size:13px}
+.group-name-dialog footer button:last-child{background:#07c160;color:#fff}
+.group-member-dialog{max-height:min(70vh,560px);display:flex;flex-direction:column}
+.group-member-picker{min-height:0;overflow:auto;margin:0 -8px}
+.group-member-picker-row{width:100%;height:54px;display:flex;align-items:center;gap:10px;padding:0 8px;border:0;border-bottom:1px solid #f0f0f2;background:#fff;text-align:left}
+.group-member-check{width:20px;height:20px;flex:0 0 20px;display:grid;place-items:center;border:1px solid #c8c8cd;border-radius:50%;color:#fff;font-size:13px}
+.group-member-check.selected{border-color:#07c160;background:#07c160}
+.group-member-picker-avatar{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;overflow:hidden;border-radius:6px;background:#ededf0;color:#999}
+.group-member-picker-avatar img{width:100%;height:100%;object-fit:cover}
+.group-member-picker-row strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#333;font-size:14px;font-weight:500}
+.group-member-picker-empty{padding:22px 8px;color:#888;text-align:center;font-size:13px}
+.group-member-dialog footer button:disabled{opacity:.45}
+

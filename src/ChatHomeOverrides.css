@@ -1,0 +1,75 @@
+.wx-header .invisible-home-hitbox{position:absolute;left:0;right:auto;top:0;width:56px;height:100%;padding:0;opacity:0;cursor:pointer}
+.wx-messages-header .wx-message-add-contact{right:14px}
+.wx-messages-header>button[aria-label="更多"]{right:68px}
+.wx-messages-header .wx-message-contact-popover{right:8px}
+.wx-tabs{height:72px;flex-basis:72px}
+.contact-shortcuts{background:#fff}
+.contact-shortcut{height:49px;display:flex;align-items:center;gap:16px;padding:0 14px;border-bottom:1px solid #e6e6e9;color:#c8c8cc}
+.contact-shortcut strong{flex:1;color:#222;font-size:13px;font-weight:500}
+.shortcut-icon{width:30px;height:30px;display:grid;place-items:center;border-radius:0;background:#45b66c;color:#fff}
+.shortcut-icon img{width:100%;height:100%;object-fit:contain;border-radius:0}
+.contact-shortcut:nth-child(2) .shortcut-icon{background:#55b879}
+.contact-shortcut:nth-child(3) .shortcut-icon{background:#eead53}
+.contact-shortcut:nth-child(4) .shortcut-icon{background:#68b777}
+.wx-me-page{padding-top:20px}
+.wx-profile-groups>.wx-profile-menu:first-child{margin-top:18px}
+.wx-profile-groups>.wx-profile-menu:nth-child(2){margin-top:18px}
+.wx-profile-groups>.wx-profile-menu:last-child{margin-top:18px}
+.wx-me-page>.wx-profile-card,.wx-profile-groups>.wx-profile-menu{border-top:1px solid #e5e5e8;border-bottom:1px solid #e5e5e8}
+.wx-profile-groups .wx-profile-menu-row{height:50px}
+.conversation-row{position:relative}
+.conversation-row .contact-avatar{border-radius:5px}
+.conversation-heading strong{font-size:16px}
+.wx-messages-page,.wx-messages-page .conversation-row,.wx-messages-page .conversation-row:active,.wx-contacts-page{background:#F0EFF4}
+.wx-messages-page .wx-search,.wx-contacts-page .wx-search{background:#fff}
+.wx-messages-page .conversation-row{border:0}
+.wx-messages-page .conversation-row::before{content:"";position:absolute;top:0;right:0;left:18px;border-top:1px solid #d6d6da;pointer-events:none}
+.wx-messages-page .conversation-row:first-of-type::before{left:0}
+.wx-messages-page .conversation-row:last-child::after{content:"";position:absolute;right:0;bottom:0;left:0;border-bottom:1px solid #d6d6da;pointer-events:none}
+.conversation-heading{padding-right:72px}
+.conversation-time{position:absolute;top:13px;right:13px;font-size:10px;color:#aaa;white-space:nowrap}
+.wx-contacts-page{position:relative;min-height:0}
+.contact-group-heading{height:30px;display:flex;align-items:center;padding:0 18px;border-top:1px solid #d6d6da;border-bottom:1px solid #d6d6da;background:#e9e9ed;color:#777;font-size:16px;font-weight:500}
+.contact-group .contact-row{background:#fff}
+.contacts-page-shell{position:relative;flex:1;min-height:0;display:flex;flex-direction:column}
+.wx-contacts-page{height:100%;flex:1}
+.contacts-alphabet-index{position:absolute;z-index:10;top:0;right:4px;bottom:0;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:32px;width:22px;color:#555;font-size:16px;line-height:1;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.contacts-alphabet-index span{display:block;height:14px;min-height:14px;flex:0 0 14px;text-align:center}
+.contacts-alphabet-index span.active{color:#24a45a;font-weight:700}
+
+.wx-contacts-page .contact-shortcut strong,.wx-contacts-page .contact-row strong{font-size:20px}
+
+.wx-contacts-page .contact-avatar{border-radius:0}
+
+.wx-messages-page .contact-avatar{border-radius:0}
+
+.conversation-typing{display:inline-flex;align-items:center;gap:4px;color:#999}
+.conversation-typing>span{width:4px;height:4px;border-radius:50%;background:#999;animation:bounce 1s infinite}
+.conversation-typing>span:nth-of-type(2){animation-delay:.15s}
+.conversation-typing>span:nth-of-type(3){animation-delay:.3s}
+
+.wx-contacts-page .contact-row{gap:16px}
+
+.wx-tabs button{font-size:12px}
+.wx-tabs button>svg,.wx-tabs button>.wx-tab-message-icon{width:36px;height:36px}
+.wx-contacts-page .contact-shortcut{position:relative;border-bottom:0}
+.wx-contacts-page .contact-shortcut::after{content:"";position:absolute;right:0;bottom:0;left:11px;border-bottom:1px solid #e6e6e9;pointer-events:none}
+.wx-contacts-page .contact-group .contact-row{position:relative;border-bottom:0}
+.wx-contacts-page .contact-group .contact-row::after{content:"";position:absolute;right:0;bottom:0;left:11px;border-bottom:1px solid #f1f1f2;pointer-events:none}.wx-contacts-page .contact-shortcut,.wx-contacts-page .contact-group .contact-row{padding-left:24px}
+.wx-contacts-page .contact-shortcut::after,.wx-contacts-page .contact-group .contact-row::after{left:17px}
+.wx-messages-page .conversation-row{padding-left:18px}
+
+.wx-contacts-page .contact-row strong{font-weight:400}
+
+
+
+
+
+
+
+
+
+
+
+
+.wx-contacts-page .contact-shortcut:last-child::after{display:none}

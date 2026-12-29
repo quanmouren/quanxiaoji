@@ -1,0 +1,23 @@
+.chat-route{position:relative}
+@media (max-width:480px){.chat-phone.chat-keyboard-open{height:var(--chat-visible-height)!important;min-height:0!important;max-height:var(--chat-visible-height)!important;transition:none!important}.chat-phone.chat-keyboard-open>.messages{min-height:0;overscroll-behavior:contain}}
+@media (max-width:480px){.phone{position:relative;padding-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px));padding-bottom:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}.phone:before,.worldbook-page:before{content:"";position:absolute;z-index:1000;top:0;left:0;right:0;height:var(--safe-area-inset-top,env(safe-area-inset-top,0px));background:var(--status-bar-surface,transparent);pointer-events:none}.worldbook-page:before{position:fixed}}
+
+/* Keep page toolbars at 67px except the settings main toolbar; Android's system status area stays separate. */
+.phone :is(.wx-header,.chat-header,.group-settings-header,.settings-subheader,.settings-main-header,.role-editor-page-header,.create-role-header){box-sizing:border-box;height:67px!important;min-height:67px!important;max-height:67px;flex:0 0 67px!important}
+.phone .settings-main-header{height:123px!important;min-height:123px!important;max-height:123px;flex:0 0 123px!important}
+.phone .chat-title{top:50%;transform:translate(-50%,-50%)!important}
+.phone .chat-header .icon-button,.phone .chat-header .chat-back-button{transform:none!important}
+.phone .wx-header>strong{transform:none!important}
+.phone .wx-header>button{top:50%;transform:translateY(-50%)!important}
+.phone .group-settings-header strong{transform:none!important}
+.phone .group-settings-header button{top:50%;transform:translateY(-50%)!important}
+.phone .role-editor-page-header strong,.phone .role-editor-page-header button{transform:none!important}
+.phone .settings-main-header{padding-bottom:10px}
+.phone .moments-header{box-sizing:border-box;height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)))!important;min-height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)))!important;max-height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));flex:0 0 calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)))!important;padding-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px))}
+.phone .moments-header strong,.phone .moments-header .moments-back-button,.phone .moments-header button:last-child{transform:none!important}
+.phone .moment-composer>header{height:67px;flex:0 0 67px}
+.worldbook-page .worldbook-header{box-sizing:border-box;height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));min-height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));max-height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));flex:0 0 calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));padding:var(--safe-area-inset-top,env(safe-area-inset-top,0px)) 14px 0}
+.worldbook-page .worldbook-back,.worldbook-page .worldbook-export-all,.worldbook-page .worldbook-create-menu-button{top:auto;transform:none}
+.worldbook-page .worldbook-heading{top:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 33.5px);transform:translate(-50%,-50%)}
+.worldbook-modal-backdrop{inset:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px))) 0 0}
+

@@ -1,0 +1,48 @@
+.local-image-input{display:none}
+.add-photo{cursor:pointer;overflow:hidden}
+.add-photo.has-preview{position:relative;padding:0}
+.add-photo.has-preview img{width:100%;height:100%;object-fit:cover}
+.add-photo.has-preview span{position:absolute;inset:auto 0 0;padding:3px 0;background:#0008;color:#fff;font-size:9px}
+.moment-photo.published-photo{display:block;background:#f1f1f1}
+.published-photo img{width:100%;height:100%;object-fit:cover}
+.moment-photo-grid{width:190px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-bottom:8px}
+.moment-photo-preview-trigger{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.moment-photo-grid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.moment-photo-grid.single-photo{display:block}
+.moment-photo-grid.single-photo img{width:190px;height:145px;aspect-ratio:auto}
+.composer-photos{display:flex;flex-wrap:wrap;gap:8px;max-width:260px;margin-top:4px}
+.composer-photo-preview{position:relative;width:76px;height:76px;background:#f1f1f3}
+.composer-photo-preview>img{width:100%;height:100%;object-fit:cover}
+.composer-photo-preview>button{position:absolute;top:2px;right:2px;width:20px;height:20px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:#0009;color:#fff}
+.moment-composer .composer-photos .add-photo{flex:0 0 76px;width:76px;height:76px;margin:0}
+.moment-image-lightbox{position:fixed;z-index:100;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(0,0,0,.92);cursor:zoom-out}
+.moment-image-lightbox>img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+.moment-image-lightbox-close{position:absolute;top:max(18px,env(safe-area-inset-top));right:18px;width:42px;height:42px;display:grid;place-items:center;border:0;border-radius:50%;background:#ffffff22;color:#fff;cursor:pointer}
+.moment-composer .publish-button:disabled{opacity:.58;cursor:default}
+.moment-publish-page{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;background:#fff;color:#222}
+.phone.moments-phone.is-publishing{padding-top:0;background:#fff}
+.moments-publish-header{box-sizing:border-box;height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));min-height:calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));flex:0 0 calc(67px + var(--safe-area-inset-top,env(safe-area-inset-top,0px)));display:flex;align-items:center;justify-content:space-between;padding:var(--safe-area-inset-top,env(safe-area-inset-top,0px)) 16px 0;border-bottom:0;background:#fff}
+.moments-publish-header strong{font-size:16px;font-weight:600;text-align:center}
+.moments-publish-header button{justify-self:start;padding:8px 0;border:0;background:transparent;color:#333;font-size:14px}
+.moments-publish-header>button:first-child{font-size:16px}
+.moments-publish-header .publish-button{justify-self:end;padding:7px 15px;border-radius:6px;background:#07c160;color:#fff;font-weight:600}
+.moments-publish-header .publish-button:disabled{background:#a9d9bd;color:#fff}
+.moment-publish-content{flex:1;min-height:0;overflow:auto;padding:6px 18px 24px;overscroll-behavior:contain}
+.moment-publish-content>textarea{display:block;width:100%;min-height:155px;padding:12px 0;resize:vertical;border:0;outline:0;background:#fff;color:#222;font:inherit;font-size:16px;line-height:1.65}
+.moment-publish-content>textarea::placeholder{color:#aaa}
+.moment-publish-content .composer-photos{max-width:100%;margin:8px 0 24px}
+.moment-publish-content .composer-photos .add-photo{width:84px;height:84px;flex-basis:84px;background:#f2f2f2}
+.moment-publish-content .composer-photo-preview{width:84px;height:84px}
+.moment-publish-content .composer-options{margin:8px 0 0;border:0}
+.moment-publish-content .publish-option{width:100%;min-height:54px;display:flex;align-items:center;justify-content:space-between;padding:0;border:0;background:#fff;color:#333;text-align:left;font:inherit;font-size:14px}
+.moment-publish-content .composer-options>.publish-option{border-bottom:1px solid #ededed}
+.moment-publish-content .composer-options .publish-option span{padding:0;border:0}
+.publish-option-value{display:flex;align-items:center;gap:5px;color:#999;font-size:13px}
+.publish-option-value svg{color:#b8b8b8}
+.visibility-picker{padding:0 12px;background:#f8f8f8}
+.visibility-picker button{width:100%;min-height:58px;display:flex;align-items:center;justify-content:space-between;padding:8px 2px;border:0;background:transparent;color:#07a94f;text-align:left}
+.visibility-picker button:last-child{border-bottom:0}
+.visibility-picker button span{display:flex;flex-direction:column;gap:3px}
+.visibility-picker button strong{color:#333;font-size:14px;font-weight:500}
+.visibility-picker button small{color:#999;font-size:11px}
+.visibility-picker button svg{color:#07c160}

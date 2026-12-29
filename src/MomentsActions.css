@@ -1,0 +1,25 @@
+.moment-actions{position:relative}
+.moment-action-menu{position:absolute;z-index:4;right:30px;bottom:-7px;display:grid;grid-template-columns:1fr 1fr 1fr;width:204px;overflow:hidden;border-radius:6px;background:#45454a;color:white;box-shadow:0 3px 12px #0003}
+.moment-action-menu:after{content:"";position:absolute;right:-5px;top:50%;width:10px;height:10px;background:#45454a;transform:translateY(-50%) rotate(45deg)}
+.moment-action-menu button{width:100%;height:38px;display:flex;align-items:center;justify-content:center;gap:5px;padding:0 8px;border:0;background:transparent;color:white;font-size:11px;white-space:nowrap}
+.moment-menu-icon{width:14px;height:14px;object-fit:contain;flex:0 0 14px}
+.moment-action-menu button.delete-action{background:#3d3d42;color:#ffd7d7}
+.moment-social{display:flex;align-items:flex-start;flex-direction:column;gap:5px}
+.moment-likes{display:flex;align-items:center;gap:6px;color:#61779a;font-size:14px}
+.moment-comment{color:#313c50;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.moment-comment strong{color:#61779a;font-weight:500}
+.moment-comment-form{display:flex;gap:6px;margin-top:7px}
+.moment-comment-form input{min-width:0;flex:1;padding:6px 8px;border:1px solid #e3e3e8;border-radius:4px;outline-color:#8295b2;font-size:11px}
+.moment-comment-form button{padding:0 10px;border:0;border-radius:4px;background:#6d84a8;color:white;font-size:11px}
+.moment-comment-form button:disabled{opacity:.5}
+.moment-action-menu.has-edit-action{grid-template-columns:1fr 1fr 1fr 1fr;width:264px}
+.moment-edit-time{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding:12px 0;border-top:1px solid #eee;color:#555;font-size:12px}
+.moment-edit-time input{min-width:0;padding:7px;border:1px solid #dedee2;border-radius:4px;background:#fff;color:#25252a;font:inherit}
+.remove-composer-image{display:flex;align-items:center;gap:4px;margin-top:7px;padding:4px 0;border:0;background:none;color:#777;font-size:11px}
+.delete-confirm-scrim{position:absolute;z-index:12;inset:34px 0 0;display:grid;place-items:center;padding:20px;background:#0007}
+.delete-confirm-dialog{width:100%;max-width:310px;overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 12px 35px #0003}
+.delete-confirm-dialog p{margin:0;padding:25px 20px 22px;text-align:center;color:#25252a;font-size:14px;line-height:1.6}
+.delete-confirm-dialog>div{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ededed}
+.delete-confirm-dialog button{height:46px;border:0;border-right:1px solid #ededed;background:#fff;color:#555;font-size:14px}
+.delete-confirm-dialog button:last-child{border-right:0}
+.delete-confirm-dialog .confirm-delete-button{color:#e34d4d;font-weight:600}

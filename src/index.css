@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@font-face{font-family:"PingFang Regular";src:url("./assets/PingFang Regular_0.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"PingFang ExtraLight";src:url("./assets/PingFang ExtraLight_0.ttf") format("truetype");font-style:normal;font-weight:200;font-display:swap}
+@font-face{font-family:"PingFang Light";src:url("./assets/PingFang Light_0.ttf") format("truetype");font-style:normal;font-weight:300;font-display:swap}
+@font-face{font-family:"PingFang Medium";src:url("./assets/PingFang Medium_0.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"PingFang Bold";src:url("./assets/PingFang Bold_0.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:"PingFang Heavy";src:url("./assets/PingFang Heavy_0.ttf") format("truetype");font-style:normal;font-weight:800;font-display:swap}
+@font-face{font-family:"九心风";src:url("./assets/jiuxinfeng.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+*{box-sizing:border-box;font-family:var(--app-font-family,system-ui),sans-serif}body{margin:0;min-width:320px;background:#d9d9e8;color:#252535}button,input,textarea,select{font:inherit}
+.shared-user-avatar{display:block;flex-shrink:0;overflow:hidden;padding:0;border:0;cursor:pointer}
+.shared-user-avatar img{display:block;width:100%;height:100%;object-fit:cover}
+.shared-user-avatar-input{display:none}
